@@ -71,3 +71,5 @@ No publiques claves API, rutas sensibles, direcciones privadas ni informes compl
 Consulta [la guía](docs/GUIA.txt), [los términos](docs/TERMINOS.txt), [los créditos](docs/CREDITOS.txt) y [los cambios](CHANGELOG.md).
 
 **Desarrollo: CarlitosOrig.**
+
+**Crédito de la imagen del logotipo:** NASA (fuente indicada por CarlitosOrig; crédito específico pendiente de confirmar). Aegis no está afiliado a la NASA ni cuenta con su respaldo. [Directrices de uso de imágenes de NASA](https://www.nasa.gov/nasa-brand-center/images-and-media/).

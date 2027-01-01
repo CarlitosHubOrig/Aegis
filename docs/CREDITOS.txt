@@ -4,7 +4,9 @@ BETA 1
 Proyecto y créditos principales
 CarlitosOrig
 
-Logotipo proporcionado por CarlitosOrig.
+Imagen astronómica utilizada como logotipo: NASA (fuente indicada por CarlitosOrig).
+El crédito específico de la imagen está pendiente de confirmar.
+Aegis es un proyecto independiente, sin afiliación ni respaldo de la NASA.
 
 Tecnologías utilizadas
 Python

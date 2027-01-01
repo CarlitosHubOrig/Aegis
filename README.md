@@ -72,4 +72,4 @@ Consulta [la guía](docs/GUIA.txt), [los términos](docs/TERMINOS.txt), [los cr�
 
 **Desarrollo: CarlitosOrig.**
 
-**Crédito de la imagen del logotipo:** NASA (fuente indicada por CarlitosOrig; crédito específico pendiente de confirmar). Aegis no está afiliado a la NASA ni cuenta con su respaldo. [Directrices de uso de imágenes de NASA](https://www.nasa.gov/nasa-brand-center/images-and-media/).
+**Crédito de la imagen:** [NASA, ESA, Lotfi Ben-Jaffel (IAP & LPL)](https://ciencia.nasa.gov/sistema-solar/hubble-descubre-que-los-anillos-de-saturno-calientan-su-atmosfera/).

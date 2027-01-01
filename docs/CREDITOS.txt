@@ -4,9 +4,9 @@ BETA 1
 Proyecto y créditos principales
 CarlitosOrig
 
-Imagen astronómica utilizada como logotipo: NASA (fuente indicada por CarlitosOrig).
-El crédito específico de la imagen está pendiente de confirmar.
-Aegis es un proyecto independiente, sin afiliación ni respaldo de la NASA.
+Imagen del logotipo
+NASA, ESA, Lotfi Ben-Jaffel (IAP & LPL)
+Fuente: https://ciencia.nasa.gov/sistema-solar/hubble-descubre-que-los-anillos-de-saturno-calientan-su-atmosfera/
 
 Tecnologías utilizadas
 Python
@@ -17,4 +17,4 @@ pycaw
 comtypes
 
 Los componentes de terceros conservan sus respectivas licencias.
-Aegis es una utilidad independiente; no está afiliada a Microsoft ni a los proveedores de reputación.
+Aegis es una utilidad independiente; no está afiliada a la NASA, Microsoft ni a los proveedores de reputación.

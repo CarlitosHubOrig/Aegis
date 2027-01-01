@@ -1,0 +1,32 @@
+AEGIS — GUÍA DE USO
+BETA 1
+
+PRIMEROS PASOS
+1. Abre Aegis desde el menú Inicio. En el primer arranque lee y acepta los términos antes de iniciar la supervisión. No necesitas instalar Ollama ni introducir claves API.
+2. En Inicio revisa los avisos y el estado de supervisión. Las primeras lecturas pueden tardar.
+3. En Protección comprueba Defender y Firewall. Puedes solicitar un análisis rápido de Defender.
+4. Consulta Diagnóstico si un monitor no presenta datos. Sin datos no equivale a seguro.
+5. En Ajustes puedes adaptar los intervalos de lectura y habilitar el inicio automático de forma opcional.
+
+MONITORES
+• Procesos: revisa programas activos y su árbol de padres e hijos.
+• Terminal y Registro: consulta las señales disponibles de actividad y cambios.
+• Arranque, Servicios y Tareas: observa programas de inicio, servicios y tareas programadas.
+• Auditoría y Acceso remoto: consulta configuraciones y señales de exposición disponibles.
+• Privacidad: revisa señales observadas de uso de cámara y micrófono y su historial.
+• USB: consulta dispositivos identificados; los análisis ofrecidos dependen de Defender.
+• Conexiones, Tráfico, DNS y proxy: revisa actividad de red y cambios de configuración.
+• Enlaces y Archivos: realiza comprobaciones manuales, sin asumir que un resultado es definitivo.
+• Programas, Hosts, Compartidas, Certificados, Sesiones y Discos: consulta inventarios del equipo y cambios observados.
+• Descargas: examina archivos detectados en la carpeta Descargas y consulta su firma cuando quieras.
+• Confianza: reduce avisos heurísticos repetitivos de procesos autorizados; no certifica que sean seguros.
+• Historial: filtra registros por fechas, módulo y prioridad.
+
+QUÉ HACER ANTE UNA ALERTA
+Abre el centro de alertas, selecciona el aviso y lee su explicación. Revisa la ruta, el contexto y el programa implicado. No bloquees ni elimines archivos, procesos o reglas únicamente por una alerta. La opción de confianza no elimina el historial. La ayuda local explica términos sin IA; las consultas de reputación externas y Ollama son opcionales.
+
+SUPERVISIÓN Y CIERRE
+Cerrar la ventana normalmente oculta Aegis en la bandeja junto al reloj. Para detener la supervisión, haz clic derecho en el icono y elige Salir de Aegis. Mientras está apagado no reconstruye todos los eventos que ocurrieron; una lectura parcial o un intervalo largo también pueden omitir actividades breves.
+
+DESINSTALACIÓN
+Primero sal de Aegis por completo. Si hiciste cambios manuales en firewall o arranque y quieres revertirlos, hazlo desde Aegis antes de salir. Abre Desinstalar Aegis en el menú Inicio, o selecciona Aegis en Configuración > Aplicaciones > Aplicaciones instaladas. Se conservan los datos locales y los cambios de seguridad manuales. No se modifica la instalación Alpha.

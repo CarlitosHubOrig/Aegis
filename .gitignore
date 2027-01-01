@@ -1,0 +1,35 @@
+# Python y entornos de desarrollo
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+
+# Datos locales, credenciales y resultados privados
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+terms_acceptance.json
+.aegis-install.json
+secrets.json
+credentials.json
+
+# Artefactos de trabajo
+*.zip
+*.obj
+*.o
+setup/native_launcher/test_pe
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,7 @@
+# Dependencias identificadas en los imports. Versiones exactas aún por confirmar
+# en el equipo de pruebas; no es un lockfile reproducible.
+PySide6
+psutil
+pywin32
+pycaw
+comtypes

@@ -1,0 +1,33 @@
+AEGIS — TÉRMINOS Y CONDICIONES
+Versión BETA 1 | 1 de enero de 2027
+Proyecto: CarlitosOrig
+
+1. Naturaleza y finalidad
+Aegis es una utilidad de supervisión y diagnóstico de seguridad para Windows. Su objetivo es facilitar la observación de eventos y cambios del equipo. No es un antivirus, no sustituye Microsoft Defender ni otras medidas de seguridad y no garantiza la detección de amenazas.
+
+2. Versión beta
+La aplicación está en evaluación. Puede contener errores, alertas incorrectas, omisiones o problemas de compatibilidad y rendimiento. Se recomienda mantener copias de seguridad, conservar las protecciones de Windows activas y comprobar cualquier aviso antes de actuar. La ausencia de alertas no significa que el equipo esté libre de amenazas.
+
+3. Uso autorizado
+Utiliza Aegis en equipos propios o en aquellos para los que tengas autorización. No emplees la aplicación para acceder sin autorización a información de otras personas ni para vulnerar su privacidad. Los cambios manuales de firewall, inicio y otras configuraciones deben realizarse únicamente cuando comprendas su efecto.
+
+4. Datos y privacidad
+Los datos de supervisión y preferencias pueden incluir información técnica sensible, como rutas de archivos, procesos, direcciones de red y eventos del sistema. Aegis conserva sus registros y preferencias localmente en la carpeta Atlas del perfil de Windows. Las claves de reputación se guardan en el Administrador de credenciales de Windows cuando está disponible. Protege los informes exportados y revisa su contenido antes de compartirlos.
+Las consultas de reputación a VirusTotal o AbuseIPDB son opcionales y pueden transmitir el indicador consultado al proveedor elegido, sujeto a sus propios términos. Ollama también es opcional; si lo habilitas y solicitas una consulta, Aegis entrega el texto elegido al servidor local configurado. No necesitas instalar Ollama para utilizar Aegis.
+El instalador descarga dependencias Python mediante pip. La instalación por sí sola no habilita el inicio automático con Windows.
+
+5. Acciones de seguridad
+La aplicación informa sobre señales observadas; una alerta no constituye prueba de actividad maliciosa. Las comprobaciones y análisis de Microsoft Defender dependen de Windows y sus permisos. Los resultados de terceros no son definitivos. Las acciones de modificación que Aegis ofrece deben ser revisadas y confirmadas por el usuario.
+
+6. Desinstalación
+Puedes retirar la instalación beta mediante el menú Inicio o Aplicaciones instaladas de Windows. Por seguridad, la desinstalación normal conserva el historial, las preferencias, las credenciales, los archivos exportados y las modificaciones de seguridad que hayas decidido aplicar. Revierte los cambios manuales desde la aplicación antes de desinstalar si así lo deseas. Una instalación Alpha separada no se elimina.
+
+7. Disponibilidad y responsabilidades
+Aegis Beta se ofrece para pruebas, sin promesa de disponibilidad continua, ausencia de fallos ni cobertura completa de seguridad. El usuario debe comprobar los resultados y realizar copias de seguridad. Estas condiciones no pretenden limitar derechos irrenunciables que puedan corresponder al usuario según la legislación aplicable.
+
+8. Componentes de terceros
+Aegis utiliza Python y bibliotecas de terceros, entre ellas Qt/PySide6, psutil, pywin32, pycaw y comtypes. Sus autores mantienen sus respectivos derechos y licencias. La mención de terceros no implica afiliación ni respaldo.
+
+9. Aceptación
+Si estás de acuerdo, acepta expresamente estos términos al primer inicio de Aegis, antes de activar la supervisión. Si no aceptas, la aplicación se cerrará sin iniciar los monitores. Aegis guarda localmente la fecha de aceptación y la huella del texto aceptado; si cambian las condiciones, se solicitará de nuevo la aceptación. El texto está disponible posteriormente en Ayuda > Términos.
+

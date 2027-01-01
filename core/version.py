@@ -1,0 +1,6 @@
+"""Identidad única de la versión de distribución."""
+VERSION = "0.50"
+VERSION_LABEL = "BETA 1"
+PUBLISHER = "CarlitosOrig"
+APP_ID = "Aegis.CarlitosOrig"
+MUTEX_NAME = r"Local\Aegis.CarlitosOrig.Distribution"
